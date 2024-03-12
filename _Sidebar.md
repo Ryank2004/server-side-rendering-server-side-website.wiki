@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-> [📦 Inhoud](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Inhoud)
+> [📦 Inhoud](https://github.com/Ryank2004/server-side-rendering-server-side-website/wiki/Inhoud)
 
 ## 🌱 Development Lifecycle
 
