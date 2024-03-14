@@ -91,6 +91,8 @@ Door te kijken naar de sitemap die ik heb gemaakt wist ik welke pagina's ik moes
 
 ``
 
+
+
 // Maak een GET route voor de index
 app.get('/', function (request, response) {
     // fetchJson("https://fdnd-agency.directus.app/admin/content/dh_services").then((apiData) => {
