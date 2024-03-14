@@ -112,3 +112,83 @@ app.get('/initiatieven', function (request, response){
 })
 
 ```
+
+## 08/03/2024
+
+Vandaag ben ik van start gegaan met het bouwen van de website. Ik ben natuurlijk mobile first begonnen. Voor deze sprint neem ik een handige tip mee die ik van Declan (De Voorhoede) heb gekregen, namelijk: Zet onder de verschillende elementen media queries met verschillende breakpoints. Wat hij hier mee bedoeld is maak niet 1 media querie voor een groter ontwerp maar kijk per stukje van je website wanneer het lelijk word of juist mooi blijft. 
+
+Ik ben begonnen met het maken van de HTML en ben tijdens het schrijven ook een beetje bezig geweest met algemene styling.
+
+```html
+
+<div class="buurtcampus-informatie">
+    <img class="informatie-image" src="/assets/filip-urban-ffJ8Qa0VQU0-unsplash.jpg">
+    <div class="informatie-container">
+        <h2 class="informatie-titel">Wat is BuurtCampus?</h2>
+        <p class="informatie-text">Op Buurtcampus vind je een diverse verzameling van initiatieven variërend van groene projecten, zoals buurtmoestuinen en zwerfvuil opruimacties, tot culturele evenementen zoals straatfeesten en kunstworkshops.
+    </div>
+</div>
+
+<div class="initiatief-informatie">
+    <img class="informatie-image" src="/assets/ABC west.png">
+    <div class="informatie-container">
+        <h2 class="informatie-titel">De initatieven</h2>
+        <p class="informatie-text">Elk initiatief is opgestart door mensen uit de buurt, voor de buurt. Het is een fantastische manier om nieuwe mensen te ontmoeten, je vaardigheden te ontwikkelen, en een positieve impact te hebben op je directe omgeving.
+    </div>
+</div>
+
+```
+
+Waar het kan gebruik ik dezelfde classes. Dit bespaart dubbel CSS werk. Ik probeer alles ook een duidelijke Class name te geven met kebabcase.
+<br>
+
+Hieronder zie je een voorbeeld van mijn algemene styling classes. Ik heb deze bewust op classes gezet en niet op elementen. 
+
+```css
+
+
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-family:  var(--mainFont);
+    color: var(--tekstKleur);
+}
+
+.text {
+    font-family: var(--mainFont);
+    font-weight: 300;
+    font-size: 1.1em;
+    padding-top: .5em;
+    color: var(--tekstKleur);
+}
+.h1 {
+    font-family: var(--mainFont);
+    font-weight: 600;
+    font-size: 2.5em;
+    color: var(--tekstKleur);
+}
+
+@media screen and (min-width: 900px) {
+    
+    .h1 {
+    font-weight: 800;
+    font-size: 4.5em;
+    }
+}
+.h2 {
+    font-family: var(--mainFont);
+    color: var(--tekstKleur);
+    font-weight: 600;
+    font-size: 1.5em;
+}
+
+@media screen and (min-width: 900px) {
+    .h2 {
+        font-size: 1.9em;
+    }
+}
+
+```
