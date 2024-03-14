@@ -82,3 +82,20 @@ Ook maken we gebruik custom properties. Zo hebben we een :root waar allerlei kle
 Dit is handig omdat we nu op een punt bovenin het css bestand alle kleuren en basis properties hebben staan, zodat het duidelijk en overzichtelijk is en daarbij is het heel makkelijk om aanpassingen te maken, aangezien je nu maar op 1 plek iets hoeft aan te passen wat verder effect op je hele site heeft. Wat werken een stuk efficienter maakt.
 
 Ook in het 'css nesten' voorbeeld zijn het gebruik van custom properties te zien.
+
+## 07/03/2024
+
+**Routes maken**
+
+Door te kijken naar de sitemap die ik heb gemaakt wist ik welke pagina's ik moest maken en wat daar de routes van zou moeten worden. De volgende stap is de routes zelf schrijven in VScode. Dat gebeurt als volgt:
+
+`` javascript
+
+// Maak een GET route voor de index
+app.get('/', function (request, response) {
+    // fetchJson("https://fdnd-agency.directus.app/admin/content/dh_services").then((apiData) => {
+
+    response.render('index')
+    })
+
+``
