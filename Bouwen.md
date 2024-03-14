@@ -97,3 +97,18 @@ app.get('/', function (request, response) {
     })
 
 ```
+met '/' word de homepagina bedoel. Wanneer de browser zich hierop bevind haalt hij alle data uit de API op. Op de laatste regel zie je dat de index pagina word gerenderd als response. Dit is het ejs bestand van de homepagina.
+
+Op deze manier maak je voor alle pagina's verschillende routes. Als je kijkt naar de initiatieven pagina zie je gelijk verschil. Je ziet dat de URL anders is en dat er een ander ejs bestand word gerenderd. Ook vertaal je de data naam naar een naam naar keuze voor in het ejs bestand.
+
+``` javascript
+
+app.get('/initiatieven', function (request, response){
+    fetchJson('https://fdnd-agency.directus.app/items/dh_services').then((initiatievenData) => {
+
+    response.render('initiatieven', {initiatieven: initiatievenData.data})
+    })
+
+})
+
+```
