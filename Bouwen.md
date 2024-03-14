@@ -142,7 +142,7 @@ Ik ben begonnen met het maken van de HTML en ben tijdens het schrijven ook een b
 Waar het kan gebruik ik dezelfde classes. Dit bespaart dubbel CSS werk. Ik probeer alles ook een duidelijke Class name te geven met kebabcase.
 <br>
 
-Hieronder zie je een voorbeeld van mijn algemene styling classes. Ik heb deze bewust op classes gezet en niet op elementen. 
+Hieronder zie je een voorbeeld van mijn algemene styling classes. Ik heb deze bewust op classes gezet en niet op elementen. Hier zie je dus ook dat ik de media querie onder de class zet. Zo heb ik alles netjes bij elkaar gezet en kan ik het helemaal customizen.
 
 ```css
 
