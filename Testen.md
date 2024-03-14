@@ -9,3 +9,7 @@ Om mijn website te testen op toegankelijkheid doe ik een lighthouse test. Hier z
 
 <br> 
 De performance is een stuk lager dan ik had verwacht. Ik heb deze stockfoto's niet aangepast qua size. Het kost daardoor veel laadtijd (Veel= milliseconden xD) 
+
+Hieronder staat de lighthouse test op de initiatieven pagina. De performance is hier 100% omdat er weinig content op staat. Ik heb een best lage score op toegankelijkheid en dat komt door regels CSS die ik niet gebruik. Althans dat vind de computer, Ik gebruik deze regels namelijk wel. Ik ga nog uitzoeken hoe ik dit kan oplossen. 
+
+<img width="1512" alt="Screenshot 2024-03-14 at 21 06 14" src="https://github.com/Ryank2004/server-side-rendering-server-side-website/assets/25478764/53b5370e-210e-4317-96d4-a78417daa486">
