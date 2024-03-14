@@ -89,7 +89,7 @@ Ook in het 'css nesten' voorbeeld zijn het gebruik van custom properties te zien
 
 Door te kijken naar de sitemap die ik heb gemaakt wist ik welke pagina's ik moest maken en wat daar de routes van zou moeten worden. De volgende stap is de routes zelf schrijven in VScode. Dat gebeurt als volgt:
 
-`` javascript
+``
 
 // Maak een GET route voor de index
 app.get('/', function (request, response) {
