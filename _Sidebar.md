@@ -12,4 +12,4 @@
 
 ## Sprint review
 
->[👨🏻‍💼 Sprint review](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Sprint-review)
+>[👨🏻‍💼 Sprint review](https://github.com/Ryank2004/server-side-rendering-server-side-website/wiki/Sprint-review)
